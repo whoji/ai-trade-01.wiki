@@ -26,7 +26,7 @@ Welcome to the ai-trade-01 wiki!
 * https://pythonprogramming.net/python-programming-creating-automated-trading-strategy/
 * https://www.oreilly.com/content/algorithmic-trading-in-less-than-100-lines-of-python-code/
 * https://towardsdatascience.com/algorithmic-trading-bot-python-ab8f42c37145
-* https://blog.quantinsti.com/python-trading/
+* [x] https://blog.quantinsti.com/python-trading/
 * https://gbeced.github.io/pyalgotrade/
 * https://medium.com/automation-generation/step-by-step-guide-to-running-a-simple-trading-algorithm-in-the-cloud-using-pythonanywhere-bc66835d1521
 
