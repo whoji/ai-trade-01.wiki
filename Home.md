@@ -29,3 +29,6 @@ Welcome to the ai-trade-01 wiki!
 * https://blog.quantinsti.com/python-trading/
 * https://gbeced.github.io/pyalgotrade/
 * https://medium.com/automation-generation/step-by-step-guide-to-running-a-simple-trading-algorithm-in-the-cloud-using-pythonanywhere-bc66835d1521
+
+#### General trading tips
+* https://www.forexfactory.com/showthread.php?t=453703
