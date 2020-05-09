@@ -5,9 +5,11 @@ Welcome to the ai-trade-01 wiki!
 * Slip: price slippage: wanted trade price != execution price
 * hedge
 * Indicators
+  * SMA
   * MACD (timeframes?)
   * RSI
   * Stochastic
+  * Cyclic indicator?
 
 ### Possible Trading Platforms
 * TD Ameritrade
