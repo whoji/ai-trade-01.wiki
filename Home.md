@@ -5,7 +5,7 @@ Welcome to the ai-trade-01 wiki!
 * Slip: price slippage: wanted trade price != execution price
 * hedge
 * Indicators
-  * MACD
+  * MACD (timeframes?)
   * RSI
   * Stochastic
 
