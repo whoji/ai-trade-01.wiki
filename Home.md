@@ -4,6 +4,10 @@ Welcome to the ai-trade-01 wiki!
 * Spread
 * Slip: price slippage: wanted trade price != execution price
 * hedge
+* Indicators
+  * MACD
+  * RSI
+  * Stochastic
 
 ### Possible Trading Platforms
 * TD Ameritrade
