@@ -14,8 +14,11 @@ Welcome to the ai-trade-01 wiki!
 * Binance
 * Oanda
 
+### Paper Trading
+* investing.com
+* swingtradebot.com
 
-### Tutorial
+### Tutorials
 #### Simple Algo Trading
 * https://www.datacamp.com/community/tutorials/finance-python-trading
 * https://pythonprogramming.net/python-programming-creating-automated-trading-strategy/
