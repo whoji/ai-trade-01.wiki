@@ -32,3 +32,6 @@ Welcome to the ai-trade-01 wiki!
 
 #### General trading tips
 * https://www.forexfactory.com/showthread.php?t=453703
+
+#### General Finance
+* https://www.youtube.com/watch?v=HdHlfiOAJyE&list=PLUl4u3cNGP63B2lDhyKOsImI7FjCf6eDW
