@@ -15,6 +15,8 @@ Welcome to the ai-trade-01 wiki!
 * TD Ameritrade
 * Binance
 * Oanda
+* Robinhood
+* [Alpaca](https://alpaca.markets/)
 
 ### Paper Trading
 * investing.com
