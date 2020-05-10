@@ -37,3 +37,4 @@ Welcome to the ai-trade-01 wiki!
 
 #### General Finance
 * https://www.youtube.com/watch?v=HdHlfiOAJyE&list=PLUl4u3cNGP63B2lDhyKOsImI7FjCf6eDW
+* https://www.reddit.com/r/algotrading/comments/g690fz/jpm_big_data_and_ai_strategies_pdf/
