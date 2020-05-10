@@ -13,6 +13,7 @@ Welcome to the ai-trade-01 wiki!
 
 ### Possible Trading Platforms
 * TD Ameritrade
+  * [python wrapper](https://www.reddit.com/r/algotrading/comments/g1e805/i_wrote_a_python_wrapper_around_td_ameritrade_api/)
 * Binance
 * Oanda
 * Robinhood
